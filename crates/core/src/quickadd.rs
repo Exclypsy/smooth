@@ -419,6 +419,10 @@ mod tests {
             ("pt", "Dentista 9h amanhã", "Dentista", 1, Some(540)),
             ("cs", "Zubař zítra v 15:30", "Zubař", 1, Some(930)),
             ("cs", "Oběd v sobotu 12:00", "Oběd", 2, Some(720)),
+            ("sk", "Zubár zajtra o 15:30 hod.", "Zubár", 1, Some(930)),
+            ("sk", "Obed v sobotu 12:00", "Obed", 2, Some(720)),
+            ("sk", "Obed v nedelu o 12.30", "Obed", 3, Some(750)),
+            ("sk", "Ísť so psom von", "Ísť so psom von", 0, None),
             ("hu", "Fogorvos holnap 15 óra", "Fogorvos", 1, Some(900)),
             ("hu", "Ebéd szombaton 12:30", "Ebéd", 2, Some(750)),
             ("hu", "Holnapután hívd Annát", "hívd Annát", 2, None),
@@ -503,6 +507,7 @@ mod tests {
         for (s, v) in [
             ("Timer 10 Minuten", 600),
             ("minuteur 1h 30min", 5400),
+            ("časovač 5 minút", 300),
             ("计时10分钟", 600),
             ("10分タイマー", 600),
             ("タイマー １時間３０分", 5400),
